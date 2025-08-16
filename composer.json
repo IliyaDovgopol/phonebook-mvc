@@ -1,0 +1,11 @@
+{
+    "name": "illia/test",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
